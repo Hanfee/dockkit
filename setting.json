@@ -1,0 +1,15 @@
+{
+  "auth": {
+    "registry": "registry.xxx.com",
+    "username": "user-01",
+    "password": "pass-01",
+    "namespace": "dockkit"
+  },
+  "advance": {
+    "provenance": false,
+    "os" : "linux",
+    "arch" : "amd64",
+    "platform": "amd64",
+    "skopeo": false
+  }
+}
